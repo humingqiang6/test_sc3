@@ -1,21 +1,29 @@
-```
+```fsharp
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.exe
+*.dll
+*.so
 *.o
 *.obj
 *.out
+*.pdb
+*.dll.config
+*.exe.config
+*.nupkg
+*.snupkg
 
 # Dependencies
-.venv/
-venv/
-env/
-node_modules/
+packages/
+bin/
+obj/
+out/
+target/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -25,27 +33,15 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+*.userprefs
+*.user
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.egg-info/
-.eggs/
-dist/
+# Build output
 build/
-*.egg
+dist/
 ```
