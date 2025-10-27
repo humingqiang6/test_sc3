@@ -1,12 +1,1 @@
-```bash
-# Shell script backups
-*.sh~
-*~
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-```
+Nothing to output - the added files are both Python source files (.py) which should not be ignored according to the rules.
