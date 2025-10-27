@@ -1,4 +1,4 @@
 ```
-# Docker-related
-Dockerfile.goapp
+# Compiled and build artifacts
+*.ex
 ```
