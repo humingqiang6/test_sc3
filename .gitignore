@@ -1,4 +1,3 @@
-```
-# Generated from file changes
-*.thrift
-```
+(recipe_61b4a0f0917ba84d.rb is a source code file, not a build artifact, dependency, or temp file - no ignores needed)
+
+# No .gitignore content needed - the added file is a source code file that should be tracked
