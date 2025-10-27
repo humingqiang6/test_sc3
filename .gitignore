@@ -1,16 +1,1 @@
-```
-# Perl-specific
-*.pl~
-
-# Backup files
-*log_parser_backup*
-
-# Temp files
-*.tmp
-*~
-.swp
-.swo
-
-# Logs
-*.log
-```
+Nothing to output - the added files are both Groovy source files (.groovy) which are source code and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
