@@ -1,17 +1,16 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -22,8 +21,17 @@ venv/
 .vscode/
 .idea/
 
-# Distribution and build directories
-dist/
-build/
-target/
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+**/target/
+Cargo.lock
 ```
