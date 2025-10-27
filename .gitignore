@@ -1,7 +1,37 @@
-```graphql
-# GraphQL files (if they are generated)
-*.graphql
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# If these are temporary/experimental files
-*xntqwyhezo.graphql
+# Environment and config files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```
