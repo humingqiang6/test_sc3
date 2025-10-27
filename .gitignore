@@ -1,16 +1,1 @@
-```
-# Perl-specific
-*.pl~
-
-# Backup files
-*log_parser_backup*
-
-# Temp files
-*.tmp
-*~
-.swp
-.swo
-
-# Logs
-*.log
-```
+(empty)
