@@ -1,4 +1,1 @@
-```
-# No build artifacts, dependencies, or temporary files detected in changes
-# Only source/config files present
-```
+Nothing needs to be ignored based on the provided changes. The added file 'user-interface.ts' is a source code file that should be tracked in version control.
