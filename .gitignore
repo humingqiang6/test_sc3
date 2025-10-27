@@ -1,1 +1,7 @@
-Nothing to output - the added files are both Groovy source files (.groovy) which are source code and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.png
+```
