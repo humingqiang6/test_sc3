@@ -1,1 +1,12 @@
-(lambda_function_12345.py is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```bash
+# Shell script backups
+*.sh~
+*~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
