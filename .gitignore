@@ -1,18 +1,4 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-find_max
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Output files
-*.txt
-!*.txt
-output_*.txt
+*.m
 ```
