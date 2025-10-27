@@ -1,3 +1,1 @@
-```go
-
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is `form.html`, which is a source file that should be tracked in version control.
