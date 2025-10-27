@@ -1,11 +1,4 @@
-```
-# Temp files and backups
-*_
-*.tmp
-*.backup
-*.bak
-
-# Test files
-test_file*
-backup_test_file*
+```toml
+# Configuration files that might contain sensitive data
+*.toml
 ```
