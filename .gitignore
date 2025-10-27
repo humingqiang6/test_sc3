@@ -1,5 +1,1 @@
-```
-*.sh.swp
-*.sh.swo
-*.tmp
-```
+Nothing to output - the change list contains only a source code file (.ml) and no build artifacts, dependencies, or temp files that need to be ignored.
