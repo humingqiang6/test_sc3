@@ -1,0 +1,3 @@
+https://httpbin.org/html -> Error fetching https://httpbin.org/html: 503 Server Error: Service Temporarily Unavailable for url: https://httpbin.org/html
+https://example.com -> Example Domain
+https://httpbin.org/robots.txt -> Error fetching https://httpbin.org/robots.txt: 503 Server Error: Service Temporarily Unavailable for url: https://httpbin.org/robots.txt
