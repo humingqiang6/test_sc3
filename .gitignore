@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-find_max
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Output files
-*.txt
-!*.txt
-output_*.txt
-```
+Nothing to output - the added file 'multiplication_table.nim' is a source code file and should not be ignored.
