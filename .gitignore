@@ -1,22 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-
-# Log files
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.cr
 ```
