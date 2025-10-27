@@ -1,1 +1,18 @@
-Nothing needs to be added to .gitignore for this change list. The file `even_check.pl` is a Perl source file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+find_max
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Output files
+*.txt
+!*.txt
+output_*.txt
+```
