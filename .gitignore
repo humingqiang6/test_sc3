@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The only added file is `HelloScala.scala`, which is a source code file and should not be ignored.
+```graphql
+# GraphQL files (if they are generated)
+*.graphql
+
+# If these are temporary/experimental files
+*xntqwyhezo.graphql
+```
