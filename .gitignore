@@ -1,10 +1,27 @@
 ```
-# Swap files
-*swap_output_*.txt
-swap_template
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.backup
+*.lock.hcl
 
-# Temp files
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
