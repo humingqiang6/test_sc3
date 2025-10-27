@@ -1,18 +1,25 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
 
-# Executables
-find_max
+# Dependencies
+.venv/
+venv/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
-# Output files
-*.txt
-!*.txt
-output_*.txt
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
