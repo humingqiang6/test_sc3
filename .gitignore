@@ -1,42 +1,16 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
+# Perl-specific
+*.pl~
 
-# Logs and temp files
-*.log
+# Backup files
+*log_parser_backup*
+
+# Temp files
 *.tmp
-*.swp
+*~
+.swp
+.swo
 
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.jenkins/
-
-# Build artifacts
-dist/
-build/
-target/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
