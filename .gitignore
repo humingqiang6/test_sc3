@@ -1,4 +1,5 @@
 ```
-# Generated from file changes
-*.thrift
+# Configuration files
+*.yml
+*.yaml
 ```
