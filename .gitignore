@@ -1,1 +1,30 @@
-Nothing needs to be ignored based on the provided changes. The added file 'user-interface.ts' is a source code file that should be tracked in version control.
+```
+# Compiled Elixir files
+*.beam
+*.ex~
+
+# Build artifacts
+ebin/
+_build/
+
+# Dependencies
+deps/
+mix.lock
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+```
