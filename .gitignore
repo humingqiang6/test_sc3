@@ -1,78 +1,52 @@
 ```
-# Prolog related
-*.pl~
-
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
+*.zip
+*.tar
+*.gz
+*.tar.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.dll
-*.a
-*.lib
+.venv/
+venv/
+node_modules/
+deps/
+_build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build directories
-build/
-dist/
-target/
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-.venv/
-venv/
-.env
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache/
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# General temp and build files
-*.tmp
-*.temp
-*.log
-*~
-.DS_Store
-Thumbs.db
+# Elixir specific
+*.beam
+*.ez
+.erlang.cookie
+.rebar3/
 ```
