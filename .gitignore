@@ -1,18 +1,13 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-_build/
-# Dependencies
-deps/
-_rebar/
-# Logs and temp files
-*.log
+# Generated/Temporary files
 *.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+*~
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Docker
+docker-compose-*.yml
 ```
