@@ -1,42 +1,16 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.fst
-*.vvp
-*.bin
-*.hex
-*.out
-*.obj
+*.asm
 *.o
-
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
-*.exe
+*.obj
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-
-# Simulation and synthesis tools
-*.vcd
-*.fst
-*.ghw
-*.sdf
-*.sdc
-*.xdc
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
