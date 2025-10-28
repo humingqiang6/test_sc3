@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file '2p1y4h2ph4.lua' is a source code file that should be tracked in version control.
+```
+# Makefile backups
+*Makefile_*
+```
