@@ -1,3 +1,46 @@
-(recipe_61b4a0f0917ba84d.rb is a source code file, not a build artifact, dependency, or temp file - no ignores needed)
+```bash
+# Temporary and build files
+*.tmp
+*.swp
+*.swo
 
-# No .gitignore content needed - the added file is a source code file that should be tracked
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
