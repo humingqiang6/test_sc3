@@ -1,4 +1,1 @@
-```
-# Jenkins artifacts
-Jenkinsfile
-```
+Nothing needs to be added to .gitignore for this change list. The added files are Ruby source code files (.rb) which should be tracked in version control.
