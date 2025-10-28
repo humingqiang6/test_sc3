@@ -1,10 +1,1 @@
-```
-# Swap files
-*swap_output_*.txt
-swap_template
-
-# Temp files
-*.tmp
-*.swp
-*.swo
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a source code file (.rb) without any build artifacts, dependencies, or temporary files.
