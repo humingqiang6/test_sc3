@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added files (mathUtils.js, random_test_name.txt, test_7whwcin28fq.js) are source/config files that should be tracked in version control.
+```
+# CI/CD
+.gitlab-ci.yml
+*.yml
+```
