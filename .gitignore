@@ -1,5 +1,20 @@
-(todo-list-component.js is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
 
-```javascript
+# Dependencies
+.julia/
+*.jl.cov
+*.jl.mem
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.julia_scratch/
 ```
