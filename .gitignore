@@ -1,5 +1,4 @@
 ```
-*.sh.swp
-*.sh.swo
-*.tmp
+# Compiled and build artifacts
+*.ex
 ```
