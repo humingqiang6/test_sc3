@@ -1,4 +1,11 @@
 ```
-*.tex
-temp_*.txt
+# HTML files (if generated)
+*.html
+
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
