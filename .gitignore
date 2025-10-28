@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added file 'd9qur7u4ao.py' is a source code file that should be tracked in version control.
+```
+# Zig installation directories
+zig-install/
+zig-linux-x86_64-0.13.0/
+
+# Compressed archive
+zig.tar.xz
+```
