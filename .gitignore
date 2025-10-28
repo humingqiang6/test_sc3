@@ -1,25 +1,5 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-
-# Dependencies
-lib/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Configuration files
+*.yml
+*.yaml
 ```
