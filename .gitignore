@@ -1,20 +1,21 @@
 ```
 # Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-*.jl.cov
-*.jl.mem
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
-.julia_scratch/
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
