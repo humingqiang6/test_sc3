@@ -1,24 +1,5 @@
-```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
-
-# Cache directories
-.cache/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+```powershell
+# PowerShell script backup files
+*.ps1~
+*~
 ```
