@@ -1,4 +1,4 @@
 ```
-# Generated from file changes
-*.thrift
+node_modules/
+package-lock.json
 ```
