@@ -1,1 +1,45 @@
-(lambda_function_12345.py is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```gitignore
+# Compiled and binary files
+*.pyc
+*.pyo
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+.venv/
+venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
+dist/
+build/
+target/
+.mypy_cache/
+.pytest_cache/
+```
