@@ -1,4 +1,5 @@
-```toml
-# Configuration files that might contain sensitive data
-*.toml
+```
+# GraphQL schema files should not be ignored as they are source files
+# bsm0aunswt.graphql
+# schema.graphql
 ```
