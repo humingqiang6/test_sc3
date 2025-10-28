@@ -1,1 +1,30 @@
-Nothing should be ignored based on the provided file changes. The added file `greeting_widget_4829.dart` is a source code file that should be tracked in version control.
+```
+# Backup files
+*~
+*.bak
+*.backup
+
+# Haskell specific
+*.hi
+*.o
+*.dyn_o
+*.so
+*.dylib
+*.dll
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+*.prof
+*.vix
+*.tix
+.stack-work/
+.hie/
+
+# Generated files
+listLength_*.hs
+
+# System files
+.DS_Store
+Thumbs.db
+```
