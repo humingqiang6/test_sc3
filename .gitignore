@@ -1,1 +1,18 @@
-(empty)
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+_build/
+# Dependencies
+deps/
+_rebar/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
