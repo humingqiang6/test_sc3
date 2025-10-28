@@ -1,11 +1,10 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Compiled files
+*.plc
+*.plx
 
-# Dependencies
-.venv/
-venv/
+# Perl-specific
+perl-*/
 
 # Logs and temp files
 *.log
@@ -20,4 +19,8 @@ venv/
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
