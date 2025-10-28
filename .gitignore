@@ -1,5 +1,1 @@
-(person_class.rb is a source code file, so no ignores are needed)
-
-```ruby
-
-```
+Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are legitimate source code files that should be tracked in version control.
