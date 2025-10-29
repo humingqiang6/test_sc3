@@ -1,16 +1,1 @@
-```
-# Perl-specific
-*.pl~
-
-# Backup files
-*log_parser_backup*
-
-# Temp files
-*.tmp
-*~
-.swp
-.swo
-
-# Logs
-*.log
-```
+Nothing needs to be added to the .gitignore file based on the provided changes. The added file 'db_connect_8370.php' is a source code file and should not be ignored.
