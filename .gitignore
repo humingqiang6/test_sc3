@@ -1,4 +1,12 @@
 ```
-# Compiled and build artifacts
-*.m
+# PowerShell temp files
+*.ps1
+
+# Logs and temp files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
 ```
