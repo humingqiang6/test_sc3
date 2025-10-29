@@ -1,16 +1,11 @@
 ```
-# VBA/Excel related temp files
-*.tmp
-*.bak
-*.~*
-Thumbs.db
-.DS_Store
-
-# Generated macro files
-macro_*.vba
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
 ```
