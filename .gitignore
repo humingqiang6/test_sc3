@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.fs
+# R-specific ignores
+*.Rhistory
+*.RData
+*.rds
+*.Rproj.user/
+.Rproj.user/
 ```
