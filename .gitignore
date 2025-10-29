@@ -1,5 +1,1 @@
-```powershell
-# PowerShell script backup files
-*.ps1~
-*~
-```
+Nothing should be ignored based on the provided file changes. The added file `lcjQkYHnutQc.jl` is a Julia source code file, which should not be ignored.
