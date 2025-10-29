@@ -1,3 +1,1 @@
-```
-# GraphQL schema files are source code - not ignoring them
-```
+Nothing should be ignored based on the provided file changes. The added file 'calculate_mean.m' is a source code file (MATLAB/Octave) and does not fall into any of the categories that should be ignored.
