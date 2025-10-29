@@ -1,19 +1,13 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Logs and temp files
-*.log
+# Temporary/Generated files
 *.tmp
-*.swp
+*.temp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Docker related
+.dockerenv
 ```
