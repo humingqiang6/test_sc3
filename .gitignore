@@ -1,17 +1,72 @@
 ```
-# Environment files
+# TypeScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Temporary and cache files
-*.tmp
-*.swp
-*.swo
+# Editors
+.vscode/
+.idea/
 
-# Logs
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Python (if Python project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
 
-# Generated files
-*.json
+# Build results
+build/
+dist/
+*.egg
+*.egg-info/
+MANIFEST
+MANIFEST.in
+*.so
+
+# Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+jspm_packages/
+
+# IDE
+.DS_Store
+Thumbs.db
 ```
