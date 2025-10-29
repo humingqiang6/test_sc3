@@ -1,4 +1,22 @@
 ```
 # Compiled and build artifacts
-*.r
+*.o
+*.obj
+*.out
+
+# Assembly-specific
+*.asm~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
