@@ -1,1 +1,30 @@
-Nothing to output - the added file 'focus-directive.vue' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.dyn_o
+*.dyn_hi
+
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+*.cabal/packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Randomly generated files
+factorial_random_*.hs
+
+# GHCi files
+*.ghc.environment
+```
