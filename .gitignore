@@ -1,13 +1,10 @@
 ```
-# VBA/Excel related temp files
-*.tmp
-*.bak
-*.~*
-Thumbs.db
-.DS_Store
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Generated macro files
-macro_*.vba
+# Logs
+*.log
 
 # Environment files
 .env
