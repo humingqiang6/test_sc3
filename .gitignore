@@ -1,16 +1,16 @@
 ```
-# Terraform files
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.backup
-*.lock.hcl
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Dependencies
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -21,7 +21,8 @@
 .vscode/
 .idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
