@@ -1,4 +1,17 @@
 ```
-# Generated from file changes
-*.thrift
+# Build artifacts
+*.zig
+build_*.zig
+
+# Dependencies
+zig*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
