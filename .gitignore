@@ -1,11 +1,1 @@
-```
-# Temp files and backups
-*_
-*.tmp
-*.backup
-*.bak
-
-# Test files
-test_file*
-backup_test_file*
-```
+Nothing needs to be added to .gitignore for this change list. The added file `fortran_cba5b08e98a5e21f.f90` is a source code file with a `.f90` extension, which should not be ignored.
