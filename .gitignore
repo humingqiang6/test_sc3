@@ -1,1 +1,37 @@
-Nothing should be ignored since the added files are Python source files (.py) which are source code and should be tracked in version control.
+```
+# Compiled and build artifacts
+*.rs.bk
+*.exe
+*.dll
+*.so
+*.a
+*.o
+*.obj
+*.out
+target/
+
+# Dependencies
+Cargo.lock
+vendor/
+.cargo/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rust-specific
+**/target/
+Cargo.lock
+```
