@@ -1,28 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(student_data_85616.lua and student_grades.lua are source code files, no build artifacts, dependencies, or temp files in the changes)
 
-# Dependencies
-.julia/
-.zig/
+(student_data_85616.lua and student_grades.lua are Lua source files, which are source code and should not be ignored)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(student_data_85616.lua and student_grades.lua are source code files, no build artifacts, dependencies, or temp files in the changes)
