@@ -1,5 +1,4 @@
-(person_class.rb is a source code file, so no ignores are needed)
-
-```ruby
-
+```
+# Compiled and build artifacts
+*.fs
 ```
