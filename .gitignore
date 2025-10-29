@@ -1,24 +1,27 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
+dist/
+build/
+*.js.map
+*.min.js
+*.bundle.js
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
@@ -26,28 +29,26 @@ __pycache__/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Build directories
-dist/
-build/
-target/
-*.class
+# Distribution / packaging
+.Python
+*.so
+*.egg-info/
+*.egg
 
-# Package managers
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
 
-# Compression
+# Pytest
+.pytest_cache/
+
+# Compressed files
 *.zip
 *.gz
 *.tar
