@@ -1,4 +1,25 @@
 ```
-# Compiled and build artifacts
-*.cr
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*_build/
+.dune/
+_dbuild/
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+# Logs and temp files
+*.log
+*.tmp
+# System files
+.DS_Store
+Thumbs.db
 ```
