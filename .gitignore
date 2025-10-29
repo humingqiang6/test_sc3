@@ -1,1 +1,32 @@
-Nothing should be ignored based on the provided file changes. The added file `greeting_widget_4829.dart` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
+
+# Dependencies
+Pods/
+Carthage/
+build/
+DerivedData/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
