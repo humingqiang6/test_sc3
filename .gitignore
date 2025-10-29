@@ -1,4 +1,15 @@
 ```
-# Makefile backups
-*Makefile_*
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.user
+.vs/
+.vscode/
+*.log
+*.tmp
+*.obj
+*.exe
+*.dll
+*.pdb
+*.userprefs
 ```
