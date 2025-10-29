@@ -1,1 +1,14 @@
-Nothing needs to be added to the .gitignore file based on the provided changes. The added file 'db_connect_8370.php' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+```
