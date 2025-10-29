@@ -1,15 +1,58 @@
 ```
-*.csproj.user
-*.userosscache
-*.sln.docstates
-*.user
-.vs/
-.vscode/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.class
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
 *.log
 *.tmp
-*.obj
-*.exe
-*.dll
-*.pdb
-*.userprefs
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# R specific
+*.RData
+*.Rhistory
+.Rproj.user/
 ```
