@@ -1,33 +1,5 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-lib/
-libs/
-jars/
-target/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-build/
-dist/
-out/
+# Compiled Python files
+*.pyc
+__pycache__/
 ```
