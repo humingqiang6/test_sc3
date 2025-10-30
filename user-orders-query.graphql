@@ -1,0 +1,21 @@
+# GraphQL查询：获取用户及其订单信息
+query GetUserWithOrders($userId: ID!) {
+  user(id: $userId) {
+    id
+    name
+    email
+    createdAt
+    orders {
+      id
+      orderDate
+      status
+      totalAmount
+      items {
+        productId
+        productName
+        quantity
+        price
+      }
+    }
+  }
+}
