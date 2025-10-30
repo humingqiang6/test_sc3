@@ -5,42 +5,37 @@ __pycache__/
 *.o
 *.obj
 *.out
+*.so
+*.dll
+*.exe
+*.class
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
 
 # Compressed files
 *.zip
@@ -65,4 +60,10 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Julia specific
+.julia/
+*.ji
+*.jl.cov
+*.jl.mem
 ```
