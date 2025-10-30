@@ -1,28 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-target/
-Cargo.lock
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+temp_*.txt
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Logs
+*.log
 ```
