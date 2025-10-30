@@ -1,1 +1,32 @@
-Nothing to output - the added file 'random_numbers.f90' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+# Dependencies
+target/
+# Editors
+.vscode/
+.idea/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+*.env.*
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+# Testing
+.pytest_cache/
+.mypy_cache/
+```
