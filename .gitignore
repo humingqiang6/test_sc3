@@ -1,3 +1,9 @@
-(date_time_ab4323c0545fc2ce.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
+```
+# Environment files
+.env
+.env.local
+*.env.*
 
-(empty — output nothing)
+# Configuration files that might contain sensitive data
+*.ini
+```
