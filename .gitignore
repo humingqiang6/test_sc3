@@ -1,8 +1,3 @@
-```bash
-# Temporary shell scripts
-*.sh.swp
-*.sh~
-
-# Memory check related temporary files
-memory_check_*.sh
+```
+*.asm
 ```
