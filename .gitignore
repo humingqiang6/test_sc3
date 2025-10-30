@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing should be ignored based on the provided file changes. The added file `keras_model_dense.py` is a source code file that should be tracked in version control.
