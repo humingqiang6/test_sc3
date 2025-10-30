@@ -1,16 +1,36 @@
 ```
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.rda
+*.Rda
+*.o
+*.so
+*.dll
+*.dylib
+*.tar.gz
+
+# Dependencies
+lib/
+library/
+packrat/
+renv/
+
 # Temporary files
 *.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
+*.temp
+*~
+.swp
+.swo
 
 # Logs
 *.log
 
-# Backup/deployment files
-*deployment-*.yaml
+# Environment
+.Renviron
+.Rprofile
 ```
