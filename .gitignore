@@ -1,25 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors/IDE
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Random script files (if generated)
-random_*.sh
+# Compiled and build artifacts
+*.cr
 ```
