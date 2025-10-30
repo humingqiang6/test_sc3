@@ -1,0 +1,52 @@
+# This is a sample INI configuration file with comments
+# INI files are used to store configuration settings in key-value pairs
+
+# Application settings section
+[application]
+# Name of the application
+name = MySampleApp
+
+# Version of the application
+version = 1.0.0
+
+# Debug mode flag - set to true for development
+debug = true
+
+# Database settings section
+[database]
+# Host address for the database
+host = localhost
+
+# Port number for database connection
+port = 5432
+
+# Database name
+database_name = myapp_db
+
+# Username for database authentication
+username = db_user
+
+# Password for database authentication (should be secured in production)
+password = db_password
+
+# Network settings section
+[network]
+# Server timeout in seconds
+timeout = 30
+
+# Maximum number of connections allowed
+max_connections = 100
+
+# Enable SSL for secure connections
+ssl_enabled = true
+
+# Logging settings section
+[logging]
+# Log level (DEBUG, INFO, WARNING, ERROR, CRITICAL)
+level = INFO
+
+# Log file path
+file_path = /var/log/mysampleapp.log
+
+# Whether to enable console logging
+console_output = true
