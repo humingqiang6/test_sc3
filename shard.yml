@@ -1,0 +1,12 @@
+name: crystal_shard_demo
+version: 0.1.0
+
+dependencies:
+  http_client:
+    github: crystal-lang/http_client
+  json:
+    github: crystal-lang/json
+
+targets:
+  crystal_shard_demo:
+    main: src/main.cr
