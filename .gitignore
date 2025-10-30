@@ -1,21 +1,23 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.groovy.class
+*.class
+
+# Dependencies
+.gradle/
+build/
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
