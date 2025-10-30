@@ -1,1 +1,6 @@
-Nothing to output - the added file 'multiplication_table.nim' is a source code file and should not be ignored.
+```
+# Generated from file changes
+# Thrift generated files
+*.thrift.gen
+gen-*/
+```
