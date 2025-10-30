@@ -1,1 +1,44 @@
-Nothing needs to be added to .gitignore for this change list. The added file `fortran_cba5b08e98a5e21f.f90` is a source code file with a `.f90` extension, which should not be ignored.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated files
+metadata_*.xml
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+.venv/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# System
+.DS_Store
+Thumbs.db
+```
