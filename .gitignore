@@ -1,12 +1,1 @@
-```
-# Dependencies
-node_modules/
-
-# Test files
-*.test.js
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored based on the provided file changes. The added file 'LoginForm_8372.vue' is a source code file that should be tracked in version control.
