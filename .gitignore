@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'ancestor_relations.pl' is a source code file (Prolog file) that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Generated from file changes
+*.thrift
+```
