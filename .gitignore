@@ -1,3 +1,15 @@
-```
-# GraphQL schema files are source code - not ignoring them
+```bash
+# Temporary shell scripts
+*.sh.swp
+*.sh~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
