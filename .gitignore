@@ -1,28 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+(fd722a52c8b716eb.lua is a source code file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# Dependencies
-target/
-Cargo.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty — output nothing)
