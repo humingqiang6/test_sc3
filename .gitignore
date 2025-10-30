@@ -1,4 +1,7 @@
 ```
-# Generated from file changes
-*.thrift
+# SQL query files (if they are generated/temporary)
+*.sql
+
+# If this is a temporary query file, ignore it
+query_*.sql
 ```
