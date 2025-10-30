@@ -1,1 +1,50 @@
-Nothing should be ignored based on the provided file changes. The added files are Python source files (.py) which are source code and should not be ignored.
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+libs/
+
+# Build directories
+build/
+target/
+dist/
+out/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Python artifacts (if any Python files exist in project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Gradle
+.gradle/
+!build.gradle.kts
+```
