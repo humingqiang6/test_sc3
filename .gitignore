@@ -1,12 +1,5 @@
-```bash
-# Shell script backups
-*.sh~
-*~
+(server.go is a source file, so no ignores needed)
 
-# Temporary files
-*.tmp
-*.swp
+```go
 
-# Logs
-*.log
 ```
