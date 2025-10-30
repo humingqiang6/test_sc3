@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a JavaScript source file (personObject.js) without any build artifacts, dependencies, or temporary files that should be ignored.
