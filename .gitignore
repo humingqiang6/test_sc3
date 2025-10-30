@@ -1,1 +1,6 @@
-Nothing to output - the added file 'tabela_com_metodos_12345.lua' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.asm
+```
