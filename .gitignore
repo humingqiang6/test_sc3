@@ -1,21 +1,9 @@
 ```
-# Build artifacts
-*.js
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
+tmp.*
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Build artifacts
+*.thrift
 ```
