@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 999.99,
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Coffee Mug",
+    "price": 12.50,
+    "category": "Home & Kitchen"
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 89.99,
+    "category": "Sports & Outdoors"
+  },
+  {
+    "id": 4,
+    "name": "Book: JavaScript Guide",
+    "price": 29.95,
+    "category": "Books"
+  },
+  {
+    "id": 5,
+    "name": "Wireless Headphones",
+    "price": 149.99,
+    "category": "Electronics"
+  }
+]
