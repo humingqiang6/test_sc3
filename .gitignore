@@ -1,1 +1,10 @@
-Nothing to output - the added file 'tabela_com_metodos_12345.lua' is a source code file and should not be ignored.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
