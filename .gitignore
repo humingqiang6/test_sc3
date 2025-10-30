@@ -1,17 +1,59 @@
 ```
 # Compiled and build artifacts
-*.beam
+*.pyc
+__pycache__/
 *.o
 *.obj
-ebin/
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
 # Dependencies
-deps/
-_build/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-# Editors
+*.swo
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+venv/
+ENV/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# IDE specific
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
