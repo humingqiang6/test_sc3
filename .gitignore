@@ -1,24 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
-*.hie
-dist/
-build/
-# Dependencies
-.cabal-sandbox/
-dist-newstyle/
-# Logs and temp files
-*.log
+# VBA files
+*.vba
+
+# Backup and temporary VBA files
+*.bak
 *.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-# System files
-.DS_Store
-Thumbs.db
+*~
 ```
