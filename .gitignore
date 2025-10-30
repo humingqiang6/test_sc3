@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The added file `compiler_macro.ex` appears to be a source code file (Elixir), and the modified file `README.md` is a documentation file. Neither should be ignored.
