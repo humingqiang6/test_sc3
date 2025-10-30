@@ -1,16 +1,5 @@
 ```
-# VBA/Excel related temp files
-*.tmp
-*.bak
-*.~*
-Thumbs.db
-.DS_Store
-
-# Generated macro files
-macro_*.vba
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Shell script backup/swap files
+*.sh.swp
+*.sh~
 ```
