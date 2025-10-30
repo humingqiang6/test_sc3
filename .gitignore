@@ -1,73 +1,68 @@
 ```
-# Compiled and build artifacts
-*.pyc
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies and build artifacts
+node_modules/
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
 *.o
 *.obj
-dist/
-build/
-target/
-*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
-
-# Dependencies
+dist/
+build/
+target/
 .venv/
 venv/
-node_modules/
-.julia/
-zig*/
-.deps/
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.bak
-*.~*
-
-# Environment
 .env
 .env.local
-.env.*
-*.env
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Coverage and testing
+.mypy_cache/
+.pytest_cache/
 .coverage
 coverage/
 htmlcov/
-.pytest_cache/
-.mypy_cache/
-.nyc_output/
-coverage-final.json
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-Icon?
-```
-
-Wait, let me reconsider this. The only added file is `rotate_animation_892746.css` which is a CSS source file. There are no build artifacts, dependency directories, or temporary files in the change list. According to rule #6, if the change list contains only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
-
-```
-
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
