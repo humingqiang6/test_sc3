@@ -1,11 +1,22 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.lock.hcl
-*.zip
+# Temporary files
+*.tmp
+*.sh.swp
+*.sh~
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+.#*
 ```
