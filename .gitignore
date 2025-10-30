@@ -1,26 +1,8 @@
-```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+```bash
+# Temporary shell scripts
+*.sh.swp
+*.sh~
 
-# Dependencies
-lib/
-target/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Memory check related temporary files
+memory_check_*.sh
 ```
