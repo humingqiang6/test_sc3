@@ -1,4 +1,15 @@
 ```
-# GraphQL files - assuming these are source files, not generated
-# No ignores needed for .graphql files as they appear to be source code
+# Assembly files related artifacts (if any generated)
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
