@@ -1,0 +1,13 @@
+日志分析结果:
+日志文件: /workspace/sample.log
+总行数: 10
+错误行数: 8
+
+错误类型统计:
+------------------------------
+CRITICAL       : 1
+ERROR          : 3
+EXCEPTION      : 1
+FAILED         : 2
+FATAL          : 1
+WARNING        : 1
