@@ -1,1 +1,6 @@
-Nothing to output - the added file 'circle_area_7392.f90' is a source code file and should not be ignored.
+```
+# Zig compiler distribution
+zig-linux-x86_64-0.14.0/
+zig.tar.xz
+zig_index.json
+```
