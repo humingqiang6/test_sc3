@@ -1,1 +1,17 @@
-Nothing to output - the change list contains only a source code file (.kt) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Puppet related
+*.pp.bak
+*.pp~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+```
