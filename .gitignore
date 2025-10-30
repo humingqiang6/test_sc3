@@ -1,6 +1,1 @@
-```
-# Generated from file changes
-# Thrift generated files
-*.thrift.gen
-gen-*/
-```
+Nothing to ignore - the added files are source code files (.py) and no build artifacts, dependencies, or temporary files are present in the changes.
