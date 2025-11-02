@@ -1,18 +1,47 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-_build/
-# Dependencies
-deps/
-_rebar/
+# System files
+Thumbs.db
+.DS_Store
+
+# PowerShell files
+*.ps1
+*.psm1
+*.psd1
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 ```
