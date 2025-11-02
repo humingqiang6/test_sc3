@@ -1,13 +1,24 @@
-```bash
-# Temporary shell scripts
-*.sh.swp
-*.sh~
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Log files
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
