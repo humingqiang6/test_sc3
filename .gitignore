@@ -1,1 +1,6 @@
-Nothing should be ignored based on the provided file changes. The added files (form_e8b8ee9b37c9e745.php, form_handler.php, random_name.txt) are source code and text files that should be tracked in version control.
+```
+# Environment and config files
+.env
+.env.local
+*.env.*
+```
