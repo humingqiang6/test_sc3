@@ -1,30 +1,24 @@
 ```
-# F#/.NET build artifacts
-fsharp_app/DataProcessor/bin/
-fsharp_app/DataProcessor/obj/
-*.fsproj.nuget.dgspec.json
-*.fsproj.nuget.g.props
-*.fsproj.nuget.g.targets
-*.deps.json
-*.runtimeconfig.json
-*.pdb
-*.AssemblyAttributes.fs
-*.Up2Date
-*.AssemblyInfo.fs
-*.AssemblyInfoInputs.cache
-*.assets.cache
-*.FileListAbsolute.txt
-*.genruntimeconfig.cache
-*.AssemblyReference.cache
-*.CoreCompileInputs.cache
-project.assets.json
-project.nuget.cache
-
-# Temporary files
-*.tmp
-mLIKU9JJXh.txt
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
 
 # Dependencies
-packages/
-.nuget/
+cpan/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
