@@ -1,1 +1,45 @@
-Nothing should be ignored based on the provided file changes. The added file 'calculate_mean.m' is a source code file (MATLAB/Octave) and does not fall into any of the categories that should be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+.DS_Store
+Thumbs.db
+*.tar*
+*.zip
+*.gz
+*.rar
+*.7z
+```
