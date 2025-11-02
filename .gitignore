@@ -1,29 +1,35 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# VBA and Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbs
+*.wsf
+*.xlsm
+*.xlsb
+*.xlam
 
-# Dependencies
-.zig-cache/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*~
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Backup files
+*.bak
+*.backup
+*.old
 ```
