@@ -1,25 +1,23 @@
-```powershell
-# PowerShell session state files
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
+```
+# Compiled files
+*.class
 
-# PowerShell module cache
-ModuleCache/
-PSModulePath/
+# Test files
+*Test_*.java
 
-# PowerShell execution logs
+# Dependencies
+.gradle/
+target/
+
+# Logs and temp files
 *.log
-*.transcript
-
-# Temporary files
 *.tmp
-*~
-.DS_Store
-Thumbs.db
 
-# Environment files
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
