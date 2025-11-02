@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing should be ignored based on the provided file changes. The added file `CounterComponent1762104306.vue` is a source code file that should be tracked in version control.
