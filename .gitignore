@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Python source file (0w7byt5vs7.py) which should not be ignored.
+Nothing needs to be added to .gitignore for this change list. The added file `is_even.pl` is a Perl source code file and should not be ignored.
