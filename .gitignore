@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.pp
+# R-specific ignores
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
