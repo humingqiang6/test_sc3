@@ -1,4 +1,1 @@
-```
-# Generated from file changes
-*.thrift
-```
+Nothing should be ignored based on the provided file changes. The added file `formas.ml` is a source code file (OCaml/Standard ML) that should be tracked in version control.
