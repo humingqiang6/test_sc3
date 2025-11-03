@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The only added file is `HelloScala.scala`, which is a source code file and should not be ignored.
+Nothing should be ignored based on the provided file changes. The added file 'WelcomeComponent_v2.jsx' is a source code file that should be tracked in version control.
