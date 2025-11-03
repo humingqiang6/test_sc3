@@ -1,0 +1,20 @@
+Contagem de palavras:
+cada: 1
+contar: 2
+contém: 1
+de: 1
+diferentes: 1
+e: 1
+este: 2
+exemplo: 1
+no: 1
+outras: 1
+palavra: 1
+palavras: 2
+para: 1
+repetidas: 1
+texto: 3
+um: 1
+vamos: 1
+várias: 1
+é: 1
