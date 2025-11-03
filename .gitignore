@@ -1,8 +1,1 @@
-```
-# R-specific ignores
-*.rds
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a Python source file being added without any build artifacts, dependencies, or temporary files.
