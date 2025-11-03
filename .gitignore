@@ -1,4 +1,23 @@
 ```
-# Compiled and build artifacts
-*.cr
+# VBA files
+*.vba
+
+# Backup files
+*.bak
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
