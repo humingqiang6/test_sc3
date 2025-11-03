@@ -4,6 +4,9 @@
 __pycache__/
 *.o
 *.obj
+dist/
+build/
+target/
 *.class
 *.exe
 *.dll
@@ -12,17 +15,17 @@ __pycache__/
 *.out
 
 # Dependencies
+node_modules/
 venv/
 .venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
+.env
+.env.local
+.env.*
 .mypy_cache/
 .pytest_cache/
-.julia/
-zig*/
+.coverage
+coverage/
+htmlcov/
 
 # Logs and temp files
 *.log
@@ -30,23 +33,15 @@ zig*/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
