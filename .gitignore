@@ -1,18 +1,4 @@
 ```
-# LaTeX auxiliary files
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# GraphQL artifacts
+*.graphql
 ```
