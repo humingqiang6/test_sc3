@@ -1,0 +1,5 @@
+Exceção capturada: Esta é uma exceção lançada intencionalmente!
+Classe da exceção: java.lang.RuntimeException
+Data e hora: 2025-11-03T16:26:53.310926103
+Stack trace:
+ExcecaoAleatoria.main(ExcecaoAleatoria.java:22)
