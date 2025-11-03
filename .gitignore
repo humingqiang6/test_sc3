@@ -1,1 +1,22 @@
-Nothing should be ignored in this case. The added files (`django_view_template.py` and `r08sjyf5zh.py`) are Python source code files, which should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
+```
+# Compiled files
+*.class
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
