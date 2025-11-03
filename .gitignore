@@ -1,24 +1,49 @@
 ```
-# Compiled files
-*.class
-
-# Test files
-*Test_*.java
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.dSYM/
+*.o
+*.a
+*.dylib
+*.so
+*.bundle
 
 # Dependencies
-.gradle/
-target/
+Pods/
+Carthage/
+.swiftlint.yml
+.packages/
+.build/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.playground
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Editors
-.vscode/
-.idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
