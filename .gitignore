@@ -1,19 +1,36 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.o
+*.obj
+*.out
+*.ali
+
+# Dependencies
+*.so
+*.dll
+*.a
+*.lib
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# Build directories (if present)
+build/
+dist/
+target/
 ```
