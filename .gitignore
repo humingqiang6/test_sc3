@@ -1,4 +1,1 @@
-```
-# Generated from file changes
-*.thrift
-```
+Nothing should be ignored based on the provided file changes. The added files (`api_script.py` and `zl37txff2k.py`) are source code files that should be tracked in version control.
