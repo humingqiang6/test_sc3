@@ -1,4 +1,7 @@
 ```
-# Compiled and build artifacts
-*.m
+# XML files (if they are generated/build artifacts)
+*.xml
+
+# If compra_987654321.xml is a generated file, ignore all xml files
+# Otherwise, if it's a source file, remove the above line
 ```
