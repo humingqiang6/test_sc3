@@ -1,10 +1,5 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files (if they contain sensitive data)
-*-config-*.json
-server-config-*.json
+# CI/CD
+.gitlab-ci.yml
+xRm8KvHBRc.yml
 ```
