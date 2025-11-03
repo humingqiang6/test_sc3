@@ -1,19 +1,34 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Dependencies
-__pycache__/
-*.pyc
-# Logs and temp files
+*.dart.js
+*.js
+*.map
+*.pem
+*.key
+*.crt
 *.log
 *.tmp
 *.swp
+
+# Dependencies
+.dart_tool/
+.build/
+dist/
+packages/
+pubspec.lock
+
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
-# System files
+*.swp
+*.swo
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
