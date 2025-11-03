@@ -1,40 +1,4 @@
-```rust
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-target/
-Cargo.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Rust-specific
-**/*.rs.bk
 ```
-
-Wait, let me reconsider. The only file added is `ownership_demo.rs`, which is a Rust source file. There are no build artifacts, dependency directories, or other files that need to be ignored in the change list. The file is a source code file that should be tracked.
-
-(empty)
+# GraphQL files - assuming these are source files, not generated
+# No ignores needed as these appear to be source GraphQL files
+```
