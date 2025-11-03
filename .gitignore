@@ -1,41 +1,4 @@
 ```
-# Julia-specific ignores
-*.ji
-*.jl.c
-*.jl.o
-*.jl.so
-*.jl.dll
-*.jl.dylib
-*.jl.a
-*.jl.lib
-*.jl.obj
-*.jl.out
-
-# Julia build artifacts
-.julia/
-.julia_scratch/
-.julia_cache/
-
-# Dependencies
-.julia/
-deps/build.log
-
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.a
-*.lib
-*.so
-*.dll
-*.dylib
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.julia/config/
-.julia/logs/
+*.ex
 ```
