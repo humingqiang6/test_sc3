@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added file `postgres_connection_12345.py` is a source code file that should be tracked in version control.
+(random_macro.cr is a Crystal source file, which should not be ignored)
+
+(empty — output nothing)
