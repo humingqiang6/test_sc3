@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a source code file (.erl) which should not be ignored.
+Nothing to ignore - the change list contains only a source code file (.adb) without any build artifacts, dependencies, or temporary files.
