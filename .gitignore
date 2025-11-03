@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added file `tf_linear_regression_model_98765.py` is a source code file that should be tracked in version control.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Shell script temp files
+*.sh.swp
+
+# General temp files
+tmp.*/
+```
