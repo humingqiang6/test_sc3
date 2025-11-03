@@ -1,0 +1,39 @@
+---
+- name: Definir variables y guardarlas en archivo con nombre aleatorio
+  hosts: localhost
+  connection: local
+  gather_facts: no
+  vars:
+    mi_variable1: "Valor de ejemplo 1"
+    mi_variable2: "{{ ansible_date_time.iso8601 }}"
+    mi_variable3: 
+      - "elemento1"
+      - "elemento2"
+      - "elemento3"
+  
+  tasks:
+    - name: Generar nombre aleatorio para el archivo
+      set_fact:
+        random_filename: "/tmp/ansible_vars_{{ 100000 | random }}.txt"
+    
+    - name: Mostrar el nombre del archivo generado
+      debug:
+        msg: "Guardando variables en: {{ random_filename }}"
+    
+    - name: Guardar variables en archivo con nombre aleatorio
+      copy:
+        content: |
+          Variable 1: {{ mi_variable1 }}
+          Variable 2: {{ mi_variable2 }}
+          Variable 3: {{ mi_variable3 | join(', ') }}
+        dest: "{{ random_filename }}"
+        mode: '0644'
+    
+    - name: Confirmar que el archivo fue creado
+      stat:
+        path: "{{ random_filename }}"
+      register: archivo_estado
+    
+    - name: Mostrar resultado
+      debug:
+        msg: "Archivo creado exitosamente: {{ archivo_estado.stat.exists }}"

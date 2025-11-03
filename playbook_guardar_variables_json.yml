@@ -1,0 +1,54 @@
+---
+- name: Definir variables y guardarlas en archivo JSON con nombre aleatorio
+  hosts: localhost
+  connection: local
+  gather_facts: no
+  vars:
+    mi_variable1: "Valor de ejemplo 1"
+    mi_variable2: "{{ ansible_date_time.iso8601 }}"
+    mi_variable3: 
+      - "elemento1"
+      - "elemento2"
+      - "elemento3"
+    mi_variable4: 
+      clave1: "valor1"
+      clave2: "valor2"
+  
+  tasks:
+    - name: Generar nombre aleatorio para el archivo JSON
+      set_fact:
+        random_filename: "/tmp/ansible_vars_{{ 999999 | random }}.json"
+    
+    - name: Mostrar el nombre del archivo generado
+      debug:
+        msg: "Guardando variables en formato JSON en: {{ random_filename }}"
+    
+    - name: Guardar variables en archivo JSON con nombre aleatorio
+      copy:
+        content: |
+          {
+            "mi_variable1": "{{ mi_variable1 }}",
+            "mi_variable2": "{{ mi_variable2 }}",
+            "mi_variable3": {{ mi_variable3 | to_json }},
+            "mi_variable4": {{ mi_variable4 | to_json }}
+          }
+        dest: "{{ random_filename }}"
+        mode: '0644'
+    
+    - name: Confirmar que el archivo fue creado
+      stat:
+        path: "{{ random_filename }}"
+      register: archivo_estado
+    
+    - name: Mostrar resultado
+      debug:
+        msg: "Archivo JSON creado exitosamente: {{ archivo_estado.stat.exists }}"
+    
+    - name: Mostrar contenido del archivo
+      command: cat "{{ random_filename }}"
+      register: contenido_archivo
+      changed_when: false
+    
+    - name: Mostrar contenido del archivo en la salida
+      debug:
+        var: contenido_archivo.stdout_lines
