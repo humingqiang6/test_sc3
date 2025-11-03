@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing to ignore - the change list contains only a source code file (.nim) and no build artifacts, dependencies, or temp files.
