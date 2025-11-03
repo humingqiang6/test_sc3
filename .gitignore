@@ -1,17 +1,8 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
 # Dependencies
-deps/
-_build/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+packages-microsoft-prod.deb
+
+# Results/Output files
+*.txt
+!results_74019.txt
 ```
