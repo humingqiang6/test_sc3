@@ -1,13 +1,65 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.asm
+# Docker compose auto-generated files
+docker-compose-*.yml
 
-# Temp files
-*.tmp
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+.venv*/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Build results
+dist/
+build/
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
+.eggs/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+area/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
