@@ -1,23 +1,21 @@
 ```
-# Compiled and build artifacts
-*.groovy.class
-*.class
+# Generated files
+contagem_palavras_*.txt
 
-# Dependencies
-.gradle/
-build/
+# Perl related
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
-# Editors
+# Editor/IDE files
+*.swp
+*.swo
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
