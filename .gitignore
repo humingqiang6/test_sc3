@@ -1,1 +1,4 @@
-Nothing to ignore - the change list contains only a source code file (.scala) and no build artifacts, dependencies, or temp files.
+```
+# Compiled and build artifacts
+*.ex
+```
