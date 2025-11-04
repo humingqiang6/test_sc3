@@ -1,24 +1,4 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-.zig/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# GraphQL files are source code - no need to ignore them
+# JPOEwFQb6yww.graphql and user-orders-query.graphql are source files
 ```
