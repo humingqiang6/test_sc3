@@ -1,1 +1,39 @@
-Nothing to ignore - the added file 'for_loop_numbers.sh' is a shell script source file and should be tracked in version control.
+```
+# Puppet-related ignores
+*.pp.bak
+*.pp~
+*.rb.bak
+*.rb~
+.r10k*
+.puppet-lint*
+spec/fixtures/
+
+# Dependencies
+.rvmrc
+.bundle/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
