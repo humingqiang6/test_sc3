@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `compiler_macro.ex` appears to be a source code file (Elixir), and the modified file `README.md` is a documentation file. Neither should be ignored.
+```
+# Random Dockerfile variants
+Dockerfile.*.random
+```
