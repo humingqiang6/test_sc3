@@ -1,1 +1,22 @@
-Nothing to output - the added file 'histogram_generator.R' is a source code file and should not be ignored.
+```
+# Temporary files
+*.tmp
+*.sh.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
