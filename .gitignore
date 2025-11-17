@@ -1,5 +1,5 @@
-```
-# Swap files
-*swap_output_*.txt
-swap_template
+```yml
+# YAML files
+*.yml
+*.yaml
 ```
