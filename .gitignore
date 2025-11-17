@@ -1,22 +1,15 @@
 ```
-# Compiled files
-*.mex*
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
 
-# Dependencies and build directories
-mex/
-build/
-dist/
-*.so
-*.dylib
-*.dll
+# Dependencies
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Editors
 .vscode/
