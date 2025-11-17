@@ -1,12 +1,6 @@
 ```
-# Dependencies
-node_modules/
-
-# Test files
-*.test.js
-
-# Environment
-.env
-.env.local
-*.env.*
+# GraphQL schema files are source code - don't ignore them
+# The added .graphql files appear to be source/schema files
+# No build artifacts, dependencies, or temp files detected in changes
+# Current .gitignore is empty and no new ignores needed
 ```
