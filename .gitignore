@@ -1,1 +1,43 @@
-Nothing should be ignored in this case. The added files (`form.html` and `form_handler.php`) are both source code files that should be tracked in version control. There are no build artifacts, dependency directories, temporary files, or other items that need to be ignored based on the provided file changes.
+# R-specific files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.Rapp.history
+.Ruserdata/
+
+# Dependencies
+renv/
+packrat/
+
+# Compiled and build artifacts
+*.so
+*.o
+*.a
+*.dll
+*.dylib
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
