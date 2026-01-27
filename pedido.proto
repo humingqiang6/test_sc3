@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package pedido;
+
+message Pedido {
+  string id_pedido = 1;
+  string cliente = 2;
+  int32 cantidad = 3;
+  double precio_total = 4;
+  string direccion_envio = 5;
+  bool entregado = 6;
+}
