@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.s
-```
+Nothing needs to be added to .gitignore since only a single Fortran source file (.f90) was added without any build artifacts, dependencies, or temporary files.
