@@ -1,24 +1,12 @@
 ```
-# Compiled and build artifacts
-*.class
+# Compiled files
+*.hs~
+*.hi
 *.o
-*.obj
-*.out
-
-# Dependencies
-lib/
-target/
-build/
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.log
 
 # Editors
 .vscode/
@@ -26,31 +14,8 @@ build/
 *.swp
 *.swo
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-hs_err_pid*
-
-# Build directories
-dist/
-build/
+# Environment
+.env
+.env.local
+*.env.*
 ```
