@@ -1,1 +1,65 @@
-Nothing should be ignored since only a Swift source file was added without any build artifacts, dependencies, or temporary files.
+```gitignore
+# PowerShell related
+*.ps1~
+*.psc1~
+*.psd1~
+*.psm1~
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Build artifacts
+dist/
+build/
+target/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.DS_Store*
+ehthumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+```
