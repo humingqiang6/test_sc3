@@ -1,5 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-*.yml
-```
+Nothing needs to be added to .gitignore since only a JSX source file was added and no build artifacts, dependencies, or temporary files are present in the changes.
