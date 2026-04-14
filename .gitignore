@@ -1,4 +1,1 @@
-```
-# Configuration and HCL files
-*.hcl
-```
+Nothing needs to be added to .gitignore since only a Python source file (.py) was added, which is a source code file that should not be ignored.
