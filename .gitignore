@@ -1,26 +1,43 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# Solidity compilation artifacts
+*.sol.js
+*.sol.map
+artifacts/
 
 # Dependencies
-lib/
-target/
-build/
+node_modules/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build outputs
+build/
+dist/
+out/
 
 # Editors
 .vscode/
 .idea/
 
+# Logs
+*.log
+
 # Environment
 .env
 .env.local
 *.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Temporary files
+*.tmp
+*.temp
+*~
 ```
