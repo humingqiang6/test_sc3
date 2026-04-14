@@ -1,1 +1,42 @@
-Nothing to output - the change list contains only a source code file (.sol) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Ruby specific
+*.rb~
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Dependencies
+vendor/bundle/
+.bundle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Environment
+.env
+.env.local
+*.env.*
+```
