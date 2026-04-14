@@ -1,1 +1,72 @@
-Nothing to ignore - the added file 'u9dbbje5y2.py' is a source code file and should be tracked in git.
+```
+# Solidity compilation artifacts
+*.sol.js
+*.sol.map
+artifacts/
+
+# Dependencies
+node_modules/
+lib/
+
+# Build outputs
+build/
+dist/
+out/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Test files
+*.test.*
+.test*
+
+# Cache directories
+.cache/
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+coverage/
+
+# Distribution / packaging
+.Python
+*.so
+.libs/
+*.tar.gz
+*.whl
+
+# IDE specific
+.vs/
+*.swp
+*.swo
+*~
+```
