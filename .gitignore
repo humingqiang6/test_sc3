@@ -1,54 +1,55 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
+*.tmp
 
-# Dependencies
-venv/
-.venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-.julia/
-zig*/
-
-# Logs and temp files
+# General
 *.log
 *.tmp
 *.swp
-*.swo
+*~
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Dependencies
+node_modules/
+vendor/
 
-# System files
+# Build/compiled
+build/
+dist/
+target/
+bin/
+lib/
+
+# OS
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.o
+*.a
+*.obj
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+# Compressed
 *.zip
 *.gz
 *.tar
@@ -71,4 +72,14 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+# Testing
+.coverage
+htmlcov/
+coverage/
+.pytest_cache/
+.mypy_cache/
+
+# Documentation
+docs/_build/
+.sphinx/
